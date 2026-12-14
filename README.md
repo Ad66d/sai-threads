@@ -4,7 +4,11 @@
 
 **이미 사이 1.1.0을 사용 중이라면** 앱 상단에서 **웹 연결**을 한 번 허용하세요. 다음부터 웹의 **사이 열기** 버튼으로 앱을 실행할 수 있습니다. 브라우저에 따라 열기 확인창이 표시됩니다.
 
-Windows 앱 없이 이용하려면 [브라우저에서 사용하기](https://ad66d.github.io/sai-threads/#browser)를 펼쳐 보세요. PC에서 북마크를 한 번 저장하고 로그인한 Threads 웹 화면에서 직접 눌러야 합니다. 일부 브라우저와 모바일에서는 사용할 수 없습니다.
+**북마크 없이 PC 크롬에서 쓰려면** [브라우저용 시험판](https://ad66d.github.io/sai-threads/Sai-Chrome.zip)을 한 번 추가하세요. 압축을 풀고 확장 프로그램 관리 화면에서 개발자 모드를 켠 뒤 ‘압축해제된 확장 프로그램을 로드합니다’로 해당 폴더를 선택하세요. 사이 웹을 새로고침하면 **Threads 열고 조회**가 나타납니다. Chrome 웹 스토어 등록 전 시험판입니다.
+
+**앱이나 확장 프로그램 없이 쓰려면** [브라우저에서 사용하기](https://ad66d.github.io/sai-threads/#browser)를 여세요. [12초 영상](https://ad66d.github.io/sai-threads/bookmark.webm)처럼 손잡이가 있는 파란 ‘사이 맞팔 확인’ 버튼을 북마크 바로 끌어 놓으세요. 로그인한 Threads 웹에서 저장한 북마크를 누른 뒤 ‘동의하고 조회’를 선택하세요. 일부 브라우저와 모바일에서는 실행되지 않을 수 있습니다.
+
+크롬에서는 Ctrl + Shift + B (Mac은 ⌘ + Shift + B)로 북마크 바를 잠깐 표시했다가 다시 숨길 수 있습니다. 저장 후에는 오른쪽 위 메뉴의 ‘북마크 및 목록’에서도 찾을 수 있습니다. [Chrome 단축키 안내](https://support.google.com/chrome/answer/157179?hl=ko)
 
 ## [Windows용 사이 다운로드 ↓](https://github.com/Ad66d/sai-threads/releases/latest/download/Sai.exe)
 
